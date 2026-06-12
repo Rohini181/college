@@ -1,0 +1,66 @@
+<div class="signup-container">
+
+  <div class="signup-box">
+
+    <h2>Student Registration</h2>
+
+    <input
+      type="text"
+      [(ngModel)]="firstName"
+      placeholder="First Name">
+
+    <input
+      type="text"
+      [(ngModel)]="lastName"
+      placeholder="Last Name">
+
+    <input
+      type="email"
+      [(ngModel)]="email"
+      placeholder="Email">
+
+    <select [(ngModel)]="department">
+
+      <option value="">
+        Select Department
+      </option>
+
+      <option value="Undergraduate">
+        ECE
+      </option>
+      <option value="Undergraduate">
+        EEE
+      </option>
+      <option value="Undergraduate">
+        CSE
+      </option>
+      <option value="Undergraduate">
+        CIVIL
+      </option>
+
+      <option value="Postgraduate">
+        MCA
+      </option>
+      <option value="Postgraduate">
+        MBA
+      </option>
+
+    </select>
+
+    <input
+      type="password"
+      [(ngModel)]="password"
+      placeholder="Password">
+
+    <button (click)="register()">
+      Sign Up
+    </button>
+
+    <p>
+      Already have an account?
+      <a routerLink="/login">Login</a>
+    </p>
+
+  </div>
+
+</div>

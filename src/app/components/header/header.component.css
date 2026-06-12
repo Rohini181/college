@@ -1,0 +1,40 @@
+.navbar{
+  background:#002b80;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo img{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+}
+
+.logo span{
+  font-size:22px;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+  font-size:16px;
+}
+
+nav a i{
+  margin-right:5px;
+}
+
+nav a:hover{
+  color:yellow;
+}

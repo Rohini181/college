@@ -1,0 +1,24 @@
+.home-container{
+    padding: 30px;
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left{
+    width: 45%;
+}
+
+.right{
+    width: 50%;
+}
+
+.right img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}

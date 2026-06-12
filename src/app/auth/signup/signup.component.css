@@ -1,0 +1,39 @@
+.login-container,
+.signup-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:70vh;
+}
+
+.login-box,
+.signup-box{
+  width:400px;
+  background:#fff;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 0 15px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+.login-box input,
+.signup-box input,
+.signup-box select{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+  box-sizing:border-box;
+}
+
+.login-box button,
+.signup-box button{
+  width:100%;
+  padding:12px;
+  background:#0d47a1;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}

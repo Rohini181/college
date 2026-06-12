@@ -1,0 +1,30 @@
+<h2>Select Department</h2>
+
+<select [(ngModel)]="selectedDepartment">
+
+  <option value="">
+    Select Department
+  </option>
+
+  <option value="Undergraduate">
+    Undergraduate
+  </option>
+
+  <option value="Postgraduate">
+    Postgraduate
+  </option>
+
+</select>
+
+<br><br>
+
+<button (click)="submitDepartment()">
+  Submit
+</button>
+
+<br><br>
+
+<h3>
+  Selected Department:
+  {{selectedDepartment}}
+</h3>
